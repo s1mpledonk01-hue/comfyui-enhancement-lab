@@ -1,0 +1,1 @@
+date,workflow,workflow_revision,comfyui_version,gpu,provider,vram_gb,model,precision,input_resolution,output_resolution,frames,steps,seed,runtime_seconds,peak_vram_gb,status,notes
