@@ -30,6 +30,12 @@ See [workflow submission template](docs/WORKFLOW_TEMPLATE.md) and [benchmark pro
 
 We are exploring GPU cloud services, including [Lium](https://lium.io/), as potential infrastructure for running and benchmarking ComfyUI workflows. **This statement is not a claim that Lium has provided credits, sponsored the project, or already hosted tests.** If Lium is used, we will identify the actual GPU, configuration, and test conditions in the corresponding benchmark record.
 
+## GPU cloud referral link
+
+If you want to try GPU rentals on Lium, you can use the project maintainer's [Lium referral link](https://lium.io/register?ref=LIUM-R51NBGWL).
+
+**Disclosure:** This is a referral link belonging to the project maintainer, who may receive referral benefits if you sign up or use the service. Using it is optional. Lium is not represented as a sponsor or partner of this project.
+
 ## Contributing
 
 Contributions are welcome, including tested workflows, reproducibility notes, and benchmark data. Please respect upstream workflow, model, and dataset licenses; credit original creators; and avoid uploading private images, credentials, or copyrighted assets without permission.
