@@ -41,6 +41,12 @@ For the separate Lium proposal, see the [GPU testing pilot](docs/LIUM_PILOT.md).
 
 **Star the repo** to save it. **Watch → Custom → Releases** to get notified when new workflow JSONs or LoRAs drop.
 
+### Need one-on-one help?
+
+If a ComfyUI workflow has you stuck, I offer one-on-one help for a modest fee. I can walk you through setup, fix missing model or node errors, or help adapt the graph to your GPU. The fee depends on what you need, and we'll agree on it before I start.
+
+[Request paid help](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/issues/new?title=Paid%20workflow%20help) with a short description of what you're trying to run and where you're stuck.
+
 ## Credits and license
 
 The [dataset workflow analysis](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) credits ICEKIUB for the source workflow. The analysis is public. The supplied JSON and its derivatives are withheld pending permission to redistribute.
