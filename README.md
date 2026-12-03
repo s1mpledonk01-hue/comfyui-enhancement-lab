@@ -1,95 +1,48 @@
 # ComfyUI Enhancement Lab
 
-**Free ComfyUI workflows, practical setup guides, and reproducible GPU tests.**
+**Free ComfyUI workflows for photo and video generation, with setup notes you can actually follow.**
 
-An independent project developing and documenting workflows for character creation, LoRA dataset preparation, photo restoration, image enhancement, and video processing. The aim is to make each published workflow easier to understand, run, and adapt, with clear dependencies and examples.
+I'm Danil. I build ComfyUI graphs for different jobs, from generating an image and keeping a character consistent across shots to preparing LoRA datasets, restoring photos, and experimenting with video. I share my own workflow JSONs for free when they're ready to release. I also publish LoRAs from time to time, with the base model, trigger words, and example settings where available.
 
-**Current stage:** documentation and workflow analysis. No runnable workflow JSON, generated examples, or GPU benchmark results are published in this repository yet. The first tested releases are the next milestone.
+[Start with the workflow guide](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) · [Watch for releases](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/subscription) · [Follow me on GitHub](https://github.com/s1mpledonk01-hue)
 
-## Start here
+## Find a workflow by task
 
-| I want to… | Read this |
-| --- | --- |
-| Understand the character dataset pipeline | [FLUX.2 character dataset workflow analysis](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) |
-| See the proposed Lium collaboration | [GPU-credit pilot proposal](docs/LIUM_PILOT.md) |
-| Document a workflow for publication | [Workflow record template](docs/WORKFLOW_TEMPLATE.md) |
-| Record a GPU test | [Benchmark protocol](benchmarks/README.md) and [CSV template](benchmarks/benchmark-template.csv) |
-| Contribute or report a problem | [Contribution guide](CONTRIBUTING.md) or [open an issue](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/issues/new) |
+| Task | Where to start | Status |
+| --- | --- | --- |
+| Character consistency and LoRA dataset prep | [FLUX.2 Klein 9B dataset workflow breakdown](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) | Analysis available |
+| Photo generation, restoration, and enhancement | [Photo workflows](workflows/photo/) | Release area |
+| Video generation and enhancement | [Video workflows](workflows/video/) | Release area |
+| LoRAs and example settings | [GitHub Releases](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/releases) | Follow for new releases |
+| GPU, VRAM, speed, and settings | [Benchmark protocol and template](benchmarks/) | Templates available |
 
-## Available material
+The dataset walkthrough is available now. The public repository currently contains guides and templates. Downloadable workflow JSONs, LoRA weights, and measured benchmarks will appear as they're ready to publish.
 
-### Character dataset workflow analysis — FLUX.2 Klein 9B
+## What comes with a workflow
 
-A technical walkthrough of a supplied reference-image workflow: body reference generation, controlled character angles, variation prompts, model selectors, custom nodes, and limitations for LoRA dataset preparation.
+- **Importable JSON.** Open the graph in ComfyUI and see how its nodes connect.
+- **Setup details.** Required models, custom nodes, and settings so you can reproduce the run.
+- **Hardware notes.** GPU, VRAM, resolution, and runtime when measured, with separate notes for local and cloud runs.
+- **Examples.** Prompts, seeds, and output comparisons where the assets can be shared.
 
-**Status: analyzed, not executed.** This is a setup and analysis document, not a downloadable workflow release. It includes source credit to ICEKIUB. The supplied workflow JSON and its derivative are withheld from public distribution pending confirmation of redistribution rights.
+[See the workflow record template](docs/WORKFLOW_TEMPLATE.md)
 
-[Read the analysis →](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md)
+## Runpod · Invite a friend and get $5 in credits
 
-### Workflow and benchmark templates
+Runpod support gave me a one-time **$5 test credit** to try my ComfyUI workflow on their cloud GPUs.
 
-Templates for recording dependencies, settings, GPU/VRAM, execution time, failures, and output quality. These define the evidence expected for future tested releases.
+**New to Runpod? [Sign up using my Runpod invite](https://runpod.io?ref=xekirryl).** Eligible new users can earn referral GPU credits after spending their first $10. Runpod sets the reward amount and eligibility. I may earn credits from qualifying referrals. [See Runpod's referral terms](https://www.runpod.io/referral-and-affiliate-program).
 
-[Workflow template →](docs/WORKFLOW_TEMPLATE.md) · [Benchmark protocol →](benchmarks/README.md)
+For the separate Lium proposal, see the [GPU testing pilot](docs/LIUM_PILOT.md). [Optional Lium referral link](https://lium.io/register?ref=LIUM-R51NBGWL). I may earn referral benefits from that link too.
 
-## What a tested release will include
+## Want a workflow for your setup?
 
-- A downloadable ComfyUI JSON with clear groups and notes, where redistribution is permitted.
-- Model sources, required custom nodes, and recorded versions.
-- A short setup guide and documented inputs, prompts, seeds, and settings.
-- Example outputs and comparisons using images that may be published.
-- The GPU, VRAM, provider, measured runtime, and known limitations.
-- A clear account of what worked, what failed, and what remains untested.
+[Open an issue](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/issues/new) with the result you're after, your GPU and VRAM, and the models you want to use. Requests help me decide what to build and test next.
 
-Character dataset workflows prepare images for a separate training process; a workflow release will state explicitly whether it includes captioning or LoRA training.
+**Star the repo** to save it. **Watch → Custom → Releases** to get notified when new workflow JSONs or LoRAs drop.
 
-## Verification
+## Credits and license
 
-| Status | Meaning |
-| --- | --- |
-| **Analyzed / Unverified** | Inspected or documented; no reproducible successful run is published. |
-| **In testing** | Execution is being evaluated; results and limitations are incomplete. |
-| **Verified** | A successful run is documented with dependencies, settings, hardware, and output evidence. |
+The [dataset workflow analysis](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) credits ICEKIUB for the source workflow. The analysis is public. The supplied JSON and its derivatives are withheld pending permission to redistribute.
 
-A structural JSON check alone does not establish runtime compatibility or image quality. Verification applies to the recorded configuration, not every GPU or software version.
-
-## Lium and GPU collaboration
-
-The project is seeking a small allocation of GPU credits to prepare an initial set of **2–3 tested workflows**, with setup instructions for Lium, example outputs, and reproducible run records. The proposed scope can be agreed before testing begins.
-
-The intended benefit is practical: a reader can discover a workflow here, understand its requirements, and follow a documented path to running it on rented hardware.
-
-[Read the pilot scope, deliverables, and reporting plan →](docs/LIUM_PILOT.md)
-
-**Current relationship:** Lium is a prospective infrastructure provider. No sponsorship, supplied credits, completed Lium tests, or formal partnership is claimed.
-
-### Optional referral link
-
-[Explore Lium using the maintainer's referral link](https://lium.io/register?ref=LIUM-R51NBGWL)
-
-**Referral disclosure:** the maintainer may receive benefits from eligible referrals. Using this link is optional. If GPU credits are provided for a future test, that support will be disclosed in the relevant guide and run record.
-
-## Repository map
-
-| Path | Contents |
-| --- | --- |
-| [docs/workflows/](docs/workflows/) | Workflow analyses and setup notes |
-| [docs/WORKFLOW_TEMPLATE.md](docs/WORKFLOW_TEMPLATE.md) | Reproducibility record for future releases |
-| [docs/LIUM_PILOT.md](docs/LIUM_PILOT.md) | Proposed GPU collaboration pilot |
-| [workflows/photo/](workflows/photo/) | Photo workflow area; no JSON releases yet |
-| [workflows/video/](workflows/video/) | Video workflow area; no JSON releases yet |
-| [benchmarks/](benchmarks/) | Measurement protocol and recording template; no results yet |
-
-## Next milestones
-
-- [ ] Select original or appropriately licensed workflows for the first pilot.
-- [ ] Run short compatibility tests before full dataset generation or longer jobs.
-- [ ] Publish the first verified workflow with example outputs and a run record.
-- [ ] Complete the proposed 2–3-workflow pilot and report the actual results.
-- [ ] Expand into photo restoration and video enhancement with documented comparisons.
-
-## Contributing and licensing
-
-Contributions are welcome: workflows, troubleshooting notes, and reproducible measurements. Follow [CONTRIBUTING.md](CONTRIBUTING.md); keep original source credits and document redistribution permission.
-
-Repository-authored documentation and templates are available under the [MIT License](LICENSE). Third-party workflows, models, custom nodes, and assets retain their own terms. This repository's license does not grant rights to third-party material.
+Repository-authored docs and templates use the [MIT License](LICENSE). Third-party workflows, models, nodes, and assets retain their own terms. See [Contributing](CONTRIBUTING.md) for submissions and [the benchmark guide](benchmarks/README.md) for how tests are recorded.
