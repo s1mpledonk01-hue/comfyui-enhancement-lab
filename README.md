@@ -33,8 +33,6 @@ Runpod support gave me a one-time **$5 test credit** to try my ComfyUI workflow 
 
 **New to Runpod? [Sign up using my Runpod invite](https://runpod.io?ref=xekirryl).** Eligible new users can earn referral GPU credits after spending their first $10. Runpod sets the reward amount and eligibility. I may earn credits from qualifying referrals. [See Runpod's referral terms](https://www.runpod.io/referral-and-affiliate-program).
 
-For the separate Lium proposal, see the [GPU testing pilot](docs/LIUM_PILOT.md). [Optional Lium referral link](https://lium.io/register?ref=LIUM-R51NBGWL). I may earn referral benefits from that link too.
-
 ## Want a workflow for your setup?
 
 [Open an issue](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/issues/new) with the result you're after, your GPU and VRAM, and the models you want to use. Requests help me decide what to build and test next.
