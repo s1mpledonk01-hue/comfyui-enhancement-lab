@@ -6,17 +6,23 @@ I'm Danil. I build ComfyUI graphs for different jobs, from generating an image a
 
 [Start with the workflow guide](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) · [Watch for releases](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/subscription) · [Follow me on GitHub](https://github.com/s1mpledonk01-hue)
 
+## Photo to 4K Fidelity
+
+Upscale an existing photo to a **4096 px long edge** with the original framing. [Download the ComfyUI workflow](https://raw.githubusercontent.com/s1mpledonk01-hue/comfyui-enhancement-lab/main/workflows/photo/4k-fidelity/Photo-to-4K-Fidelity.json) · [See the demo and setup](workflows/photo/4k-fidelity/README.md)
+
+![Same crop at the same display size: input, Lanczos, and blended RealESRGAN](workflows/photo/4k-fidelity/demo/comparison.jpg)
+
 ## Find a workflow by task
 
 | Task | Where to start | Status |
 | --- | --- | --- |
 | Character consistency and LoRA dataset prep | [FLUX.2 Klein 9B dataset workflow breakdown](docs/workflows/ai-syndicate-dataset-creator-v3-analysis.md) | Analysis available |
-| Photo generation, restoration, and enhancement | [Photo workflows](workflows/photo/) | Release area |
+| Photo upscaling | [Photo to 4K Fidelity](workflows/photo/4k-fidelity/) | JSON and demo available |
 | Video generation and enhancement | [Video workflows](workflows/video/) | Release area |
 | LoRAs and example settings | [GitHub Releases](https://github.com/s1mpledonk01-hue/comfyui-enhancement-lab/releases) | Follow for new releases |
 | GPU, VRAM, speed, and settings | [Benchmark protocol and template](benchmarks/) | Templates available |
 
-The dataset walkthrough is available now. The public repository currently contains guides and templates. Downloadable workflow JSONs, LoRA weights, and measured benchmarks will appear as they're ready to publish.
+The dataset walkthrough and Photo to 4K Fidelity workflow are available now. Further workflow JSONs, LoRA weights, and measured benchmarks will appear as they're ready to publish.
 
 ## What comes with a workflow
 
